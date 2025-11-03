@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background:#62b6cb;
+
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+
+h1, h3, h2 {
+    margin: 10px 0;
+}
+
+.heading3{
+    display: flex;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.buttonclass {
+    padding: 10px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    cursor: pointer;
+    transition: 0.2s;
+    background-color: #fff;
+}
+
+.buttonclass:hover {
+    background-color: #dfe6e9;
+}
+
+.buttonclass.active {
+    background-color: #e74c3c;
+    color: white;
+}
+
+
+textarea {
+    border: 2px solid #333;
+    width: 90%;
+    height: 100px;
+    margin-top: 10px;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 8px;
+    resize: none;
+}
+
+.copybutton {
+    margin-top: 15px;
+}
+
+.copybutton button {
+    background-color: #00a61c;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.copybutton button:hover {
+    background-color: #168127;
+}
+
+.subjectclass{
+    display: flex;
+}
+
+.subjectclass input{
+    margin-left: 5px;
+    padding: 2px;
+    border: 2px solid ;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .buttonclass {
+        font-size: 14px;
+        padding: 8px 0;
+    }
+
+    textarea {
+        width: 100%;
+        height: 80px;
+        font-size: 14px;
+    }
+
+    .copybutton button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    h3, h2 {
+        font-size: 16px;
+    }
+
+    .buttonclass {
+        font-size: 12px;
+        padding: 6px 0;
+    }
+}
